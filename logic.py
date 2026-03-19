@@ -7,7 +7,7 @@ while True:
 
     choice = input("Enter your choice: ")
 
-    # 👉 OPTION 1 — Pattern
+
     if choice == "1":
         n = int(input("Enter number of rows: "))
 
@@ -15,7 +15,7 @@ while True:
         for i in range(1, n + 1):
             print("*" * i)
 
-    # 👉 OPTION 2 — Range Analysis
+
     elif choice == "2":
         start = int(input("Enter start number: "))
         end = int(input("Enter end number: "))
@@ -32,7 +32,7 @@ while True:
 
         print("Sum from", start, "to", end, "is:", total)
 
-    # 👉 OPTION 3 — Exit
+  
     elif choice == "3":
         print("Goodbye!")
         break
